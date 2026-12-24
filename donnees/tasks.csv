@@ -1,0 +1,649 @@
+plan,task,label,predecessors,duration_days,start,finish,total_float_days,critical
+P001,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P001,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P001,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P001,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P001,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,4,0
+P001,F,Sols – zone B,E,2,2027-01-11,2027-01-12,4,0
+P001,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P001,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P002,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P002,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P002,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P002,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P002,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,5,0
+P002,F,Sols – zone B,E,2,2027-01-11,2027-01-12,5,0
+P002,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P002,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P003,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P003,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P003,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P003,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P003,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,6,0
+P003,F,Sols – zone B,E,2,2027-01-11,2027-01-12,6,0
+P003,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P003,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P004,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P004,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P004,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P004,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P004,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,5,0
+P004,F,Sols – zone B,E,2,2027-01-11,2027-01-12,5,0
+P004,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P004,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P005,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P005,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P005,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P005,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P005,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,6,0
+P005,F,Sols – zone B,E,2,2027-01-11,2027-01-12,6,0
+P005,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P005,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P006,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P006,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P006,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P006,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P006,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,7,0
+P006,F,Sols – zone B,E,2,2027-01-11,2027-01-12,7,0
+P006,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P006,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P007,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P007,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P007,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P007,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P007,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,6,0
+P007,F,Sols – zone B,E,2,2027-01-11,2027-01-12,6,0
+P007,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P007,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P008,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P008,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P008,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P008,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P008,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,7,0
+P008,F,Sols – zone B,E,2,2027-01-11,2027-01-12,7,0
+P008,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P008,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P009,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P009,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P009,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P009,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P009,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,8,0
+P009,F,Sols – zone B,E,2,2027-01-11,2027-01-12,8,0
+P009,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P009,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P010,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P010,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P010,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P010,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P010,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,3,0
+P010,F,Sols – zone B,E,2,2027-01-12,2027-01-13,3,0
+P010,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P010,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P011,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P011,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P011,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P011,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P011,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,4,0
+P011,F,Sols – zone B,E,2,2027-01-12,2027-01-13,4,0
+P011,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P011,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P012,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P012,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P012,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P012,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P012,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,5,0
+P012,F,Sols – zone B,E,2,2027-01-12,2027-01-13,5,0
+P012,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P012,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P013,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P013,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P013,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P013,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P013,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,4,0
+P013,F,Sols – zone B,E,2,2027-01-12,2027-01-13,4,0
+P013,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P013,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P014,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P014,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P014,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P014,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P014,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,5,0
+P014,F,Sols – zone B,E,2,2027-01-12,2027-01-13,5,0
+P014,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P014,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P015,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P015,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P015,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P015,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P015,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,6,0
+P015,F,Sols – zone B,E,2,2027-01-12,2027-01-13,6,0
+P015,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P015,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P016,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P016,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P016,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P016,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P016,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,5,0
+P016,F,Sols – zone B,E,2,2027-01-12,2027-01-13,5,0
+P016,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P016,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P017,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P017,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P017,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P017,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P017,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,6,0
+P017,F,Sols – zone B,E,2,2027-01-12,2027-01-13,6,0
+P017,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P017,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P018,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P018,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P018,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P018,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P018,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,7,0
+P018,F,Sols – zone B,E,2,2027-01-12,2027-01-13,7,0
+P018,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P018,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P019,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P019,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P019,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P019,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P019,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,2,0
+P019,F,Sols – zone B,E,2,2027-01-13,2027-01-14,2,0
+P019,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P019,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P020,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P020,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P020,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P020,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P020,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,3,0
+P020,F,Sols – zone B,E,2,2027-01-13,2027-01-14,3,0
+P020,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P020,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P021,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P021,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P021,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P021,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P021,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,4,0
+P021,F,Sols – zone B,E,2,2027-01-13,2027-01-14,4,0
+P021,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P021,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P022,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P022,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P022,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P022,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P022,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,3,0
+P022,F,Sols – zone B,E,2,2027-01-13,2027-01-14,3,0
+P022,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P022,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P023,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P023,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P023,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P023,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P023,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,4,0
+P023,F,Sols – zone B,E,2,2027-01-13,2027-01-14,4,0
+P023,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P023,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P024,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P024,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P024,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P024,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P024,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,5,0
+P024,F,Sols – zone B,E,2,2027-01-13,2027-01-14,5,0
+P024,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P024,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P025,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P025,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P025,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P025,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P025,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,4,0
+P025,F,Sols – zone B,E,2,2027-01-13,2027-01-14,4,0
+P025,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P025,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P026,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P026,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P026,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P026,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P026,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,5,0
+P026,F,Sols – zone B,E,2,2027-01-13,2027-01-14,5,0
+P026,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P026,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P027,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P027,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P027,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P027,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P027,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,6,0
+P027,F,Sols – zone B,E,2,2027-01-13,2027-01-14,6,0
+P027,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P027,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P028,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P028,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P028,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P028,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P028,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,3,0
+P028,F,Sols – zone B,E,3,2027-01-11,2027-01-13,3,0
+P028,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P028,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P029,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P029,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P029,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P029,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P029,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,4,0
+P029,F,Sols – zone B,E,3,2027-01-11,2027-01-13,4,0
+P029,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P029,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P030,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P030,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P030,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P030,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P030,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,5,0
+P030,F,Sols – zone B,E,3,2027-01-11,2027-01-13,5,0
+P030,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P030,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P031,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P031,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P031,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P031,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P031,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,4,0
+P031,F,Sols – zone B,E,3,2027-01-11,2027-01-13,4,0
+P031,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P031,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P032,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P032,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P032,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P032,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P032,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,5,0
+P032,F,Sols – zone B,E,3,2027-01-11,2027-01-13,5,0
+P032,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P032,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P033,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P033,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P033,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P033,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P033,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,6,0
+P033,F,Sols – zone B,E,3,2027-01-11,2027-01-13,6,0
+P033,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P033,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P034,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P034,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P034,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P034,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P034,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,5,0
+P034,F,Sols – zone B,E,3,2027-01-11,2027-01-13,5,0
+P034,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P034,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P035,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P035,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P035,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P035,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P035,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,6,0
+P035,F,Sols – zone B,E,3,2027-01-11,2027-01-13,6,0
+P035,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P035,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P036,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P036,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P036,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P036,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P036,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,7,0
+P036,F,Sols – zone B,E,3,2027-01-11,2027-01-13,7,0
+P036,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P036,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P037,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P037,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P037,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P037,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P037,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,2,0
+P037,F,Sols – zone B,E,3,2027-01-12,2027-01-14,2,0
+P037,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P037,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P038,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P038,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P038,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P038,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P038,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,3,0
+P038,F,Sols – zone B,E,3,2027-01-12,2027-01-14,3,0
+P038,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P038,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P039,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P039,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P039,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P039,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P039,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,4,0
+P039,F,Sols – zone B,E,3,2027-01-12,2027-01-14,4,0
+P039,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P039,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P040,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P040,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P040,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P040,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P040,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,3,0
+P040,F,Sols – zone B,E,3,2027-01-12,2027-01-14,3,0
+P040,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P040,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P041,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P041,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P041,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P041,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P041,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,4,0
+P041,F,Sols – zone B,E,3,2027-01-12,2027-01-14,4,0
+P041,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P041,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P042,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P042,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P042,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P042,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P042,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,5,0
+P042,F,Sols – zone B,E,3,2027-01-12,2027-01-14,5,0
+P042,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P042,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P043,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P043,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P043,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P043,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P043,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,4,0
+P043,F,Sols – zone B,E,3,2027-01-12,2027-01-14,4,0
+P043,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P043,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P044,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P044,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P044,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P044,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P044,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,5,0
+P044,F,Sols – zone B,E,3,2027-01-12,2027-01-14,5,0
+P044,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P044,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P045,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P045,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P045,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P045,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P045,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,6,0
+P045,F,Sols – zone B,E,3,2027-01-12,2027-01-14,6,0
+P045,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P045,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P046,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P046,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P046,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P046,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P046,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,1,0
+P046,F,Sols – zone B,E,3,2027-01-13,2027-01-15,1,0
+P046,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P046,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P047,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P047,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P047,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P047,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P047,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,2,0
+P047,F,Sols – zone B,E,3,2027-01-13,2027-01-15,2,0
+P047,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P047,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P048,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P048,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P048,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P048,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P048,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,3,0
+P048,F,Sols – zone B,E,3,2027-01-13,2027-01-15,3,0
+P048,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P048,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P049,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P049,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P049,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P049,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P049,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,2,0
+P049,F,Sols – zone B,E,3,2027-01-13,2027-01-15,2,0
+P049,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P049,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P050,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P050,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P050,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P050,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P050,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,3,0
+P050,F,Sols – zone B,E,3,2027-01-13,2027-01-15,3,0
+P050,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P050,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P051,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P051,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P051,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P051,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P051,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,4,0
+P051,F,Sols – zone B,E,3,2027-01-13,2027-01-15,4,0
+P051,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P051,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P052,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P052,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P052,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P052,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P052,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,3,0
+P052,F,Sols – zone B,E,3,2027-01-13,2027-01-15,3,0
+P052,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P052,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P053,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P053,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P053,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P053,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P053,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,4,0
+P053,F,Sols – zone B,E,3,2027-01-13,2027-01-15,4,0
+P053,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P053,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P054,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P054,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P054,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P054,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P054,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,5,0
+P054,F,Sols – zone B,E,3,2027-01-13,2027-01-15,5,0
+P054,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P054,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P055,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P055,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P055,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P055,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P055,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,2,0
+P055,F,Sols – zone B,E,4,2027-01-11,2027-01-14,2,0
+P055,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P055,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P056,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P056,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P056,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P056,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P056,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,3,0
+P056,F,Sols – zone B,E,4,2027-01-11,2027-01-14,3,0
+P056,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P056,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P057,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P057,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P057,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P057,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P057,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,4,0
+P057,F,Sols – zone B,E,4,2027-01-11,2027-01-14,4,0
+P057,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P057,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P058,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P058,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P058,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P058,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P058,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,3,0
+P058,F,Sols – zone B,E,4,2027-01-11,2027-01-14,3,0
+P058,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P058,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P059,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P059,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P059,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P059,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P059,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,4,0
+P059,F,Sols – zone B,E,4,2027-01-11,2027-01-14,4,0
+P059,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P059,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P060,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P060,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P060,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P060,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P060,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,5,0
+P060,F,Sols – zone B,E,4,2027-01-11,2027-01-14,5,0
+P060,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P060,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P061,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P061,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P061,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P061,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P061,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,4,0
+P061,F,Sols – zone B,E,4,2027-01-11,2027-01-14,4,0
+P061,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P061,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P062,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P062,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P062,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P062,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P062,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,5,0
+P062,F,Sols – zone B,E,4,2027-01-11,2027-01-14,5,0
+P062,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P062,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P063,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P063,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P063,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P063,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P063,E,Peinture – zone B,A,3,2027-01-06,2027-01-08,6,0
+P063,F,Sols – zone B,E,4,2027-01-11,2027-01-14,6,0
+P063,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P063,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P064,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P064,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P064,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P064,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P064,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,1,0
+P064,F,Sols – zone B,E,4,2027-01-12,2027-01-15,1,0
+P064,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P064,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P065,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P065,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P065,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P065,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P065,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,2,0
+P065,F,Sols – zone B,E,4,2027-01-12,2027-01-15,2,0
+P065,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P065,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P066,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P066,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P066,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P066,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P066,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,3,0
+P066,F,Sols – zone B,E,4,2027-01-12,2027-01-15,3,0
+P066,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P066,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P067,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P067,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P067,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P067,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P067,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,2,0
+P067,F,Sols – zone B,E,4,2027-01-12,2027-01-15,2,0
+P067,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P067,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P068,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P068,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P068,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P068,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P068,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,3,0
+P068,F,Sols – zone B,E,4,2027-01-12,2027-01-15,3,0
+P068,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P068,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P069,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P069,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P069,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P069,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P069,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,4,0
+P069,F,Sols – zone B,E,4,2027-01-12,2027-01-15,4,0
+P069,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P069,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P070,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P070,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P070,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P070,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P070,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,3,0
+P070,F,Sols – zone B,E,4,2027-01-12,2027-01-15,3,0
+P070,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P070,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P071,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P071,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P071,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P071,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P071,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,4,0
+P071,F,Sols – zone B,E,4,2027-01-12,2027-01-15,4,0
+P071,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P071,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P072,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P072,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P072,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P072,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P072,E,Peinture – zone B,A,4,2027-01-06,2027-01-11,5,0
+P072,F,Sols – zone B,E,4,2027-01-12,2027-01-15,5,0
+P072,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P072,H,Réception,G,0,2027-01-25,2027-01-25,0,1
+P073,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P073,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P073,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P073,D,Sols – zone A,C,2,2027-01-15,2027-01-18,0,1
+P073,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,0,1
+P073,F,Sols – zone B,E,4,2027-01-13,2027-01-18,0,1
+P073,G,Contrôle commun,D|F,1,2027-01-19,2027-01-19,0,1
+P073,H,Réception,G,0,2027-01-19,2027-01-19,0,1
+P074,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P074,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P074,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P074,D,Sols – zone A,C,2,2027-01-18,2027-01-19,0,1
+P074,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,1,0
+P074,F,Sols – zone B,E,4,2027-01-13,2027-01-18,1,0
+P074,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P074,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P075,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P075,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P075,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P075,D,Sols – zone A,C,2,2027-01-19,2027-01-20,0,1
+P075,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,2,0
+P075,F,Sols – zone B,E,4,2027-01-13,2027-01-18,2,0
+P075,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P075,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P076,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P076,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P076,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P076,D,Sols – zone A,C,3,2027-01-15,2027-01-19,0,1
+P076,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,1,0
+P076,F,Sols – zone B,E,4,2027-01-13,2027-01-18,1,0
+P076,G,Contrôle commun,D|F,1,2027-01-20,2027-01-20,0,1
+P076,H,Réception,G,0,2027-01-20,2027-01-20,0,1
+P077,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P077,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P077,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P077,D,Sols – zone A,C,3,2027-01-18,2027-01-20,0,1
+P077,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,2,0
+P077,F,Sols – zone B,E,4,2027-01-13,2027-01-18,2,0
+P077,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P077,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P078,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P078,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P078,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P078,D,Sols – zone A,C,3,2027-01-19,2027-01-21,0,1
+P078,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,3,0
+P078,F,Sols – zone B,E,4,2027-01-13,2027-01-18,3,0
+P078,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P078,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P079,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P079,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P079,C,Peinture – zone A,B,2,2027-01-13,2027-01-14,0,1
+P079,D,Sols – zone A,C,4,2027-01-15,2027-01-20,0,1
+P079,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,2,0
+P079,F,Sols – zone B,E,4,2027-01-13,2027-01-18,2,0
+P079,G,Contrôle commun,D|F,1,2027-01-21,2027-01-21,0,1
+P079,H,Réception,G,0,2027-01-21,2027-01-21,0,1
+P080,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P080,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P080,C,Peinture – zone A,B,3,2027-01-13,2027-01-15,0,1
+P080,D,Sols – zone A,C,4,2027-01-18,2027-01-21,0,1
+P080,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,3,0
+P080,F,Sols – zone B,E,4,2027-01-13,2027-01-18,3,0
+P080,G,Contrôle commun,D|F,1,2027-01-22,2027-01-22,0,1
+P080,H,Réception,G,0,2027-01-22,2027-01-22,0,1
+P081,A,Installation de chantier,,2,2027-01-04,2027-01-05,0,1
+P081,B,Cloisons – zone A,A,5,2027-01-06,2027-01-12,0,1
+P081,C,Peinture – zone A,B,4,2027-01-13,2027-01-18,0,1
+P081,D,Sols – zone A,C,4,2027-01-19,2027-01-22,0,1
+P081,E,Peinture – zone B,A,5,2027-01-06,2027-01-12,4,0
+P081,F,Sols – zone B,E,4,2027-01-13,2027-01-18,4,0
+P081,G,Contrôle commun,D|F,1,2027-01-25,2027-01-25,0,1
+P081,H,Réception,G,0,2027-01-25,2027-01-25,0,1
