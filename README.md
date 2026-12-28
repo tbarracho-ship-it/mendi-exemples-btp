@@ -29,6 +29,16 @@ Le calendrier court du lundi au vendredi. Dans le deuxième scénario, la zone B
 | Faire un relevé de réserves sur le terrain | [Mendi mobile](https://www.mendi.tech/mobile) complète l’application de bureau sur iPhone. Créer le chantier sur ordinateur avant la visite. |
 | Relier les outils d’une entreprise du bâtiment | [Mendi Solution](https://www.mendi.tech/solution) est un service de développement sur mesure. Audit et cahier des charges gratuits, développement sur devis. |
 
+## Guides métier
+
+Pour comparer les outils, prenez un chantier en cours et vérifiez ce que vous pourrez faire avec ses documents.
+
+- [Choisir un logiciel BTP](https://www.mendi.tech/logiciel-btp) pour un besoin précis ou pour gérer plusieurs étapes du chantier.
+- [Organiser le suivi de chantier entre le bureau et le terrain](https://www.mendi.tech/logiciel-suivi-chantier), de la visite au compte rendu.
+- [Évaluer un logiciel de maîtrise d’œuvre](https://www.mendi.tech/logiciel-moe) sur les marchés, les situations de travaux et les réserves.
+
+Si vous envisagez un développement sur mesure, partez du travail d’une équipe. [Décrivez ses méthodes et ses outils](https://www.mendi.tech/logiciel-sur-mesure-btp), puis [choisissez ce que l’application doit faire en premier](https://www.mendi.tech/application-metier-btp). Pour chaque étape, [distinguez les tâches automatisables des décisions à garder en main](https://www.mendi.tech/automatisation-btp).
+
 ## Méthode et provenance
 
 Les exemples sont fictifs et ne contiennent aucune donnée client. Les dates, marges et liens ont été contrôlés avec le moteur de Mendi Planning 0.6.4, y compris après réimport des trois XML dans ce moteur. La lecture par d’autres logiciels, notamment Microsoft Project, reste à contrôler dans la version utilisée.
